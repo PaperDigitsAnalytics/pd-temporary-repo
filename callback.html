@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Exact Redirect</title>
+  </head>
+  <body>
+    <p>Redirecting ...</p>
+
+    <script>
+      // Forward all query parameters (?code=xxx) to localhost
+      const params = window.location.search;
+      window.location = "http://localhost:8000/callback" + params;
+    </script>
+  </body>
+</html>
